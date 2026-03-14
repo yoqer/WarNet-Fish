@@ -1,5 +1,5 @@
 # WarNet-Fish
-El Pez de WarNet, está capacitado para infiltrarse en ríos y lagos, detectar y arrastrar kilómetros grandes embarcaciones.
+El Pez de WarNet, está capacitado para infiltrarse en ríos y lagos, profundizar y detectar; incluso arrastrar kilómetros grandes embarcaciones.
 
 
 
